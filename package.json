@@ -1,0 +1,21 @@
+{
+  "name": "bangladeshi-village-miniature-3d",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "atlas": "python scripts/build-catalog-atlas.py",
+    "build": "vite build",
+    "build:offline": "node -e \"process.env.SINGLEFILE='1'; import('child_process').then(c => c.execSync('npx vite build && node scripts/sync-client-html.mjs', { stdio: 'inherit', env: process.env }))\"",
+    "build:client": "npm run atlas && npm run build:offline",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}

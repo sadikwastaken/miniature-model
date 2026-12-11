@@ -1,0 +1,312 @@
+{
+  "atlasWidth": 1024,
+  "atlasHeight": 1024,
+  "items": {
+    "fullcare": {
+      "source": "image1.png",
+      "u0": 0.007812,
+      "v0": 0.837891,
+      "u1": 0.162109,
+      "v1": 0.992188,
+      "aspect": 1.845,
+      "sideColor": "#c54d88"
+    },
+    "zifday": {
+      "source": "image2.png",
+      "u0": 0.173828,
+      "v0": 0.837891,
+      "u1": 0.328125,
+      "v1": 0.992188,
+      "aspect": 1.118,
+      "sideColor": "#b082b8"
+    },
+    "monimix": {
+      "source": "image3.png",
+      "u0": 0.339844,
+      "v0": 0.837891,
+      "u1": 0.494141,
+      "v1": 0.992188,
+      "aspect": 1.434,
+      "sideColor": "#ebd638"
+    },
+    "zinc": {
+      "source": "image4.png",
+      "u0": 0.505859,
+      "v0": 0.837891,
+      "u1": 0.660156,
+      "v1": 0.992188,
+      "aspect": 1.262,
+      "sideColor": "#be76b2"
+    },
+    "forbon": {
+      "source": "image5.png",
+      "u0": 0.671875,
+      "v0": 0.837891,
+      "u1": 0.826172,
+      "v1": 0.992188,
+      "aspect": 1.744,
+      "sideColor": "#cbc398"
+    },
+    "orsaline": {
+      "source": "image6.png",
+      "u0": 0.837891,
+      "v0": 0.837891,
+      "u1": 0.992188,
+      "v1": 0.992188,
+      "aspect": 0.851,
+      "sideColor": "#d58829"
+    },
+    "vermicid": {
+      "source": "image7.png",
+      "u0": 0.007812,
+      "v0": 0.671875,
+      "u1": 0.162109,
+      "v1": 0.826172,
+      "aspect": 1.262,
+      "sideColor": "#ab7c93"
+    },
+    "bolt": {
+      "source": "image8.png",
+      "u0": 0.173828,
+      "v0": 0.671875,
+      "u1": 0.328125,
+      "v1": 0.826172,
+      "aspect": 1.009,
+      "sideColor": "#79a057"
+    },
+    "tasteme": {
+      "source": "image9.png",
+      "u0": 0.339844,
+      "v0": 0.671875,
+      "u1": 0.494141,
+      "v1": 0.826172,
+      "aspect": 0.881,
+      "sideColor": "#e0c089"
+    },
+    "joyaGreen": {
+      "source": "image10.png",
+      "u0": 0.505859,
+      "v0": 0.671875,
+      "u1": 0.660156,
+      "v1": 0.826172,
+      "aspect": 1.876,
+      "sideColor": "#b6bb79"
+    },
+    "senora": {
+      "source": "image11.png",
+      "u0": 0.671875,
+      "v0": 0.671875,
+      "u1": 0.826172,
+      "v1": 0.826172,
+      "aspect": 1.794,
+      "sideColor": "#5ebb88"
+    },
+    "femicon": {
+      "source": "image12.png",
+      "u0": 0.837891,
+      "v0": 0.671875,
+      "u1": 0.992188,
+      "v1": 0.826172,
+      "aspect": 1.38,
+      "sideColor": "#5a8fba"
+    },
+    "joyaBeltAlt": {
+      "source": "image13.png",
+      "u0": 0.007812,
+      "v0": 0.505859,
+      "u1": 0.162109,
+      "v1": 0.660156,
+      "aspect": 1.378,
+      "sideColor": "#b5ba78"
+    },
+    "kechoPack": {
+      "source": "image14.png",
+      "u0": 0.173828,
+      "v0": 0.505859,
+      "u1": 0.328125,
+      "v1": 0.660156,
+      "aspect": 1.499,
+      "sideColor": "#7e725f"
+    },
+    "pheroTrap": {
+      "source": "image15.png",
+      "u0": 0.339844,
+      "v0": 0.505859,
+      "u1": 0.494141,
+      "v1": 0.660156,
+      "aspect": 1.556,
+      "sideColor": "#5d7346"
+    },
+    "yellowTrap": {
+      "source": "image16.png",
+      "u0": 0.505859,
+      "v0": 0.505859,
+      "u1": 0.660156,
+      "v1": 0.660156,
+      "aspect": 0.558,
+      "sideColor": "#f4d308"
+    },
+    "whiteTrap": {
+      "source": "image17.png",
+      "u0": 0.671875,
+      "v0": 0.505859,
+      "u1": 0.826172,
+      "v1": 0.660156,
+      "aspect": 0.746,
+      "sideColor": "#f4f8fd"
+    },
+    "seedRedLady": {
+      "source": "image18.png",
+      "u0": 0.837891,
+      "v0": 0.505859,
+      "u1": 0.992188,
+      "v1": 0.660156,
+      "aspect": 0.744,
+      "sideColor": "#778782"
+    },
+    "seedLalChili": {
+      "source": "image19.jpg",
+      "u0": 0.007812,
+      "v0": 0.339844,
+      "u1": 0.162109,
+      "v1": 0.494141,
+      "aspect": 0.75,
+      "sideColor": "#7d8d51"
+    },
+    "seedLalBrinjal": {
+      "source": "image20.png",
+      "u0": 0.173828,
+      "v0": 0.339844,
+      "u1": 0.328125,
+      "v1": 0.494141,
+      "aspect": 0.731,
+      "sideColor": "#6f7e54"
+    },
+    "seedAciPumpkin": {
+      "source": "image21.png",
+      "u0": 0.339844,
+      "v0": 0.339844,
+      "u1": 0.494141,
+      "v1": 0.494141,
+      "aspect": 0.702,
+      "sideColor": "#a25f52"
+    },
+    "seedLalPumpkin": {
+      "source": "image22.png",
+      "u0": 0.505859,
+      "v0": 0.339844,
+      "u1": 0.660156,
+      "v1": 0.494141,
+      "aspect": 0.701,
+      "sideColor": "#8ca86a"
+    },
+    "seedBorboti": {
+      "source": "image23.png",
+      "u0": 0.671875,
+      "v0": 0.339844,
+      "u1": 0.826172,
+      "v1": 0.494141,
+      "aspect": 0.708,
+      "sideColor": "#a76e5c"
+    },
+    "seedLalCucumber": {
+      "source": "image24.png",
+      "u0": 0.837891,
+      "v0": 0.339844,
+      "u1": 0.992188,
+      "v1": 0.494141,
+      "aspect": 0.729,
+      "sideColor": "#bb795c"
+    },
+    "seedWaxGourd": {
+      "source": "image25.png",
+      "u0": 0.007812,
+      "v0": 0.173828,
+      "u1": 0.162109,
+      "v1": 0.328125,
+      "aspect": 0.715,
+      "sideColor": "#a0655a"
+    },
+    "seedDiana": {
+      "source": "image26.png",
+      "u0": 0.173828,
+      "v0": 0.173828,
+      "u1": 0.328125,
+      "v1": 0.328125,
+      "aspect": 0.735,
+      "sideColor": "#a17f87"
+    },
+    "seedAciLau": {
+      "source": "image27.png",
+      "u0": 0.339844,
+      "v0": 0.173828,
+      "u1": 0.494141,
+      "v1": 0.328125,
+      "aspect": 0.721,
+      "sideColor": "#be7d71"
+    },
+    "joyaBlue": {
+      "source": "image28.png",
+      "u0": 0.505859,
+      "v0": 0.173828,
+      "u1": 0.660156,
+      "v1": 0.328125,
+      "aspect": 1.056,
+      "sideColor": "#3d83be"
+    },
+    "lifebuoySoap": {
+      "source": "image29.jpg",
+      "u0": 0.671875,
+      "v0": 0.173828,
+      "u1": 0.826172,
+      "v1": 0.328125,
+      "aspect": 1.396,
+      "sideColor": "#e9857c"
+    },
+    "lifebuoyPump": {
+      "source": "image30.png",
+      "u0": 0.837891,
+      "v0": 0.173828,
+      "u1": 0.992188,
+      "v1": 0.328125,
+      "aspect": 0.613,
+      "sideColor": "#bfb7ca"
+    },
+    "satoTap": {
+      "source": "image31.jpg",
+      "u0": 0.007812,
+      "v0": 0.007812,
+      "u1": 0.162109,
+      "v1": 0.162109,
+      "aspect": 1.636,
+      "sideColor": "#67a0ee"
+    },
+    "lifebuoyRefill": {
+      "source": "image32.png",
+      "u0": 0.173828,
+      "v0": 0.007812,
+      "u1": 0.328125,
+      "v1": 0.162109,
+      "aspect": 0.6,
+      "sideColor": "#d25a4c"
+    },
+    "aquatabs": {
+      "source": "image33.jpeg",
+      "u0": 0.339844,
+      "v0": 0.007812,
+      "u1": 0.494141,
+      "v1": 0.162109,
+      "aspect": 2.008,
+      "sideColor": "#7fa8c8"
+    },
+    "filterFunnel": {
+      "source": "image34.png",
+      "u0": 0.505859,
+      "v0": 0.007812,
+      "u1": 0.660156,
+      "v1": 0.162109,
+      "aspect": 1.406,
+      "sideColor": "#a99ea1"
+    }
+  }
+}

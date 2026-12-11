@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f3ef">
+  <title>iDE × Prime Procure Communication — Miniature Model Project</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23181c20'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23ffffff' stroke-width='2.6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <!-- Minimal Co-Branded Loading Screen -->
+  <div id="splash" class="splash" role="status" aria-live="polite" aria-busy="true">
+    <div class="splash-ambient" aria-hidden="true">
+      <span class="splash-orb splash-orb-warm"></span>
+      <span class="splash-orb splash-orb-cool"></span>
+    </div>
+
+    <div class="splash-center">
+      <div class="splash-brand" aria-label="iDE and Prime Procure Communication">
+        <img class="splash-logo splash-logo-ide" src="./src/assets/brand/ide-logo.webp" alt="iDE" decoding="async">
+        <span class="splash-x" aria-hidden="true">×</span>
+        <img class="splash-logo splash-logo-prime" src="./src/assets/brand/prime-procure-logo.webp" alt="Prime Procure Communication" decoding="async">
+      </div>
+
+      <div class="splash-loader" aria-hidden="true">
+        <div class="splash-track">
+          <div class="splash-fill"></div>
+          <div class="splash-tip"></div>
+        </div>
+        <div class="splash-caption">
+          <span id="splash-label" class="splash-label">Loading</span>
+          <span id="splash-percent" class="splash-percent">0%</span>
+        </div>
+      </div>
+
+      <p id="splash-error" class="splash-error" hidden></p>
+      <button type="button" id="splash-retry" class="splash-retry" hidden>Try again</button>
+    </div>
+  </div>
+
+  <!-- Full-Viewport 3D Showcase -->
+  <div id="app-shell" class="app-shell">
+    <!-- Compact Floating Brand Header: logos left, light/dark toggle right -->
+    <header id="mobile-brand-bar" class="mobile-brand-bar" aria-label="Showcase header">
+      <div class="brand-logos" aria-label="iDE and Prime Procure Communication">
+        <img class="brand-logo brand-logo-ide logo-for-light" src="./src/assets/brand/ide-logo.webp" alt="iDE" decoding="async">
+        <img class="brand-logo brand-logo-ide logo-for-dark" src="./src/assets/brand/ide-logo-light.webp" alt="iDE" decoding="async">
+        <span class="brand-x" aria-hidden="true">×</span>
+        <img class="brand-logo brand-logo-prime logo-for-light" src="./src/assets/brand/prime-procure-logo.webp" alt="Prime Procure Communication" decoding="async">
+        <img class="brand-logo brand-logo-prime logo-for-dark" src="./src/assets/brand/prime-procure-logo-light.webp" alt="Prime Procure Communication" decoding="async">
+      </div>
+      <button type="button" class="theme-switch" data-theme-toggle role="switch" aria-checked="false" aria-label="Switch to dark lighting" title="Switch light / dark lighting">
+        <span class="theme-switch-track" aria-hidden="true">
+          <span class="theme-switch-thumb"></span>
+          <svg class="theme-switch-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+          <svg class="theme-switch-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+        </span>
+      </button>
+    </header>
+
+    <main class="viewport-wrap">
+      <canvas id="scene-canvas" role="img" aria-label="Interactive 3D showcase of three Bangladeshi village miniature models side by side. Click any model to explore."></canvas>
+
+      <!-- Minimal Floating Bottom Model Switcher -->
+      <nav class="focus-dock" aria-label="Select miniature model">
+        <button type="button" class="dock-btn" data-focus="all" data-label="All 3 Models" aria-pressed="true">
+          <span class="dock-label-full">All 3 Models</span>
+          <span class="dock-label-short">All 3</span>
+        </button>
+        <button type="button" class="dock-btn" data-focus="left" data-label="Vertical Gardening" aria-pressed="false">
+          <span class="dock-label-full">Vertical Gardening</span>
+          <span class="dock-label-short">Gardening</span>
+        </button>
+        <button type="button" class="dock-btn" data-focus="middle" data-label="Ideal Village Home" aria-pressed="false">
+          <span class="dock-label-full">Ideal Village Home</span>
+          <span class="dock-label-short">Village Home</span>
+        </button>
+        <button type="button" class="dock-btn" data-focus="right" data-label="NGO Sales Meeting" aria-pressed="false">
+          <span class="dock-label-full">NGO Sales Meeting</span>
+          <span class="dock-label-short">NGO Meeting</span>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <div id="status-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
